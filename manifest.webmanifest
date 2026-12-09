@@ -1,0 +1,10 @@
+{
+  "name": "روح | ROOH — المتجر والنظام المحاسبي ومقر التطوير 3D",
+  "short_name": "ROOH ERP 3D",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060a12",
+  "theme_color": "#060a12",
+  "lang": "ar",
+  "dir": "rtl"
+}
